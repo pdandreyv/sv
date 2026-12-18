@@ -18,9 +18,10 @@
         <!-- Custom Styles -->
         <link rel="stylesheet" type="text/css" href="css/styles.css">
         <link rel="stylesheet" type="text/css" href="css/media.css">
+        <link rel="stylesheet" href="{{ asset('css/landing-mobile.css') }}" media="(max-width: 767px)">
     </head>
     <body class="landing-page">
-        <a class="welcome-contact-open" data-toggle="modal" href="{{route('contact.form')}}"><span class="fa fa-envelope contact-open-icon"></span></a>
+        <a class="welcome-contact-open" data-toggle="modal" href="{{route('contact.form')}}" aria-label="Связаться с нами"><span class="fa fa-envelope contact-open-icon" aria-hidden="true"></span></a>
         <div class="top">
             @if (Route::has('login'))
                 <div class="container hero-top-bar">
